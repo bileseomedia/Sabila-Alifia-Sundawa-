@@ -1,0 +1,425 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================================
+   FONT UTILITY CLASSES — Playful Pastel Editorial Scrapbook
+   - Display / Editorial: DynaPuff (bubbly, rounded, whimsical)
+   - Playful UI: Fredoka (friendly badges, buttons, nav, titles)
+   - Note: Caveat (cute handwritten scrapbook annotations)
+   - Body: Nunito (super clean & comfortable for long paragraphs)
+   ============================================================ */
+.font-display,
+.font-editorial {
+  font-family: 'DynaPuff', 'Fredoka', system-ui, sans-serif;
+}
+
+.font-playful {
+  font-family: 'Fredoka', 'Nunito', system-ui, sans-serif;
+}
+
+.font-note {
+  font-family: 'Caveat', 'Fredoka', cursive;
+}
+
+/* ============================================================
+   SOFT 3D CLAY, EMBOSSED CARDS & STICKER UTILITIES
+   ============================================================ */
+@layer components {
+  .clay-card {
+    border: 2.5px solid rgba(255, 255, 255, 0.85);
+    box-shadow:
+      0 10px 24px -10px rgba(92, 66, 94, 0.16),
+      0 5px 0 rgba(128, 96, 122, 0.11),
+      inset 0 2px 0 rgba(255, 255, 255, 0.85);
+  }
+
+  .dark .clay-card {
+    border: 2px solid rgba(245, 238, 248, 0.14);
+    box-shadow:
+      0 14px 28px -12px rgba(10, 6, 20, 0.55),
+      0 5px 0 rgba(12, 8, 24, 0.4),
+      inset 0 1.5px 0 rgba(255, 255, 255, 0.1);
+  }
+
+  .clay-card-hover {
+    transition: transform 0.35s cubic-bezier(0.34, 1.56, 0.64, 1),
+      box-shadow 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+      border-color 0.25s ease;
+  }
+
+  .clay-card-hover:hover {
+    box-shadow:
+      0 18px 34px -12px rgba(92, 66, 94, 0.22),
+      0 8px 0 rgba(128, 96, 122, 0.13),
+      inset 0 2px 0 rgba(255, 255, 255, 0.92);
+  }
+
+  .dark .clay-card-hover:hover {
+    box-shadow:
+      0 20px 36px -12px rgba(8, 4, 16, 0.68),
+      0 8px 0 rgba(10, 6, 22, 0.5),
+      inset 0 1.5px 0 rgba(255, 255, 255, 0.16);
+  }
+
+  .clay-btn {
+    border: 2.5px solid #FFFCF7;
+    box-shadow:
+      0 5px 0 rgba(92, 66, 94, 0.2),
+      0 10px 20px -8px rgba(92, 66, 94, 0.2),
+      inset 0 2px 0 rgba(255, 255, 255, 0.72);
+    transition: transform 0.22s cubic-bezier(0.34, 1.56, 0.64, 1),
+      box-shadow 0.22s ease,
+      filter 0.2s ease;
+  }
+
+  .clay-btn:hover {
+    transform: translateY(-3px) scale(1.02);
+    box-shadow:
+      0 8px 0 rgba(92, 66, 94, 0.22),
+      0 16px 26px -10px rgba(92, 66, 94, 0.24),
+      inset 0 2px 0 rgba(255, 255, 255, 0.85);
+  }
+
+  .clay-btn:active {
+    transform: translateY(3px) scale(0.98);
+    box-shadow:
+      0 2px 0 rgba(92, 66, 94, 0.2),
+      0 4px 10px -4px rgba(92, 66, 94, 0.18),
+      inset 0 2px 0 rgba(255, 255, 255, 0.5);
+  }
+
+  .dark .clay-btn {
+    border: 2px solid rgba(255, 252, 247, 0.24);
+    box-shadow:
+      0 5px 0 rgba(10, 6, 20, 0.55),
+      0 10px 20px -8px rgba(10, 6, 20, 0.45),
+      inset 0 2px 0 rgba(255, 255, 255, 0.2);
+  }
+
+  .dark .clay-btn:hover {
+    box-shadow:
+      0 8px 0 rgba(10, 6, 20, 0.6),
+      0 16px 26px -10px rgba(10, 6, 20, 0.55),
+      inset 0 2px 0 rgba(255, 255, 255, 0.28);
+  }
+
+  .dark .clay-btn:active {
+    box-shadow:
+      0 2px 0 rgba(10, 6, 20, 0.55),
+      0 4px 10px -4px rgba(10, 6, 20, 0.4),
+      inset 0 2px 0 rgba(255, 255, 255, 0.14);
+  }
+
+  .clay-sticker {
+    border: 3px solid #FFFCF7;
+    box-shadow:
+      0 7px 16px -6px rgba(92, 66, 94, 0.2),
+      0 3px 0 rgba(128, 96, 122, 0.12),
+      inset 0 1.5px 0 rgba(255, 255, 255, 0.85);
+  }
+
+  .dark .clay-sticker {
+    border: 2.5px solid rgba(245, 238, 248, 0.26);
+    box-shadow:
+      0 8px 18px -6px rgba(10, 6, 20, 0.55),
+      0 3px 0 rgba(10, 6, 20, 0.45);
+  }
+
+  .clay-pill {
+    border: 2px solid rgba(255, 255, 255, 0.88);
+    box-shadow:
+      0 3px 0 rgba(92, 66, 94, 0.12),
+      0 6px 12px -6px rgba(92, 66, 94, 0.15),
+      inset 0 1.5px 0 rgba(255, 255, 255, 0.8);
+  }
+
+  .dark .clay-pill {
+    border: 1.5px solid rgba(245, 238, 248, 0.18);
+    box-shadow:
+      0 3px 0 rgba(10, 6, 20, 0.42),
+      0 6px 12px -6px rgba(10, 6, 20, 0.4);
+  }
+
+  .text-pop-shadow {
+    text-shadow:
+      0 3px 0 rgba(255, 252, 247, 0.95),
+      0 6px 16px rgba(142, 102, 134, 0.16);
+  }
+
+  .dark .text-pop-shadow {
+    text-shadow:
+      0 3px 0 rgba(20, 14, 34, 0.65),
+      0 8px 18px rgba(10, 6, 22, 0.55);
+  }
+}
+
+/* ============================================================
+   POLKADOT & SCRAPBOOK BACKGROUND PATTERNS
+   ============================================================ */
+.polkadot-soft {
+  background-image:
+    radial-gradient(rgba(245, 198, 214, 0.55) 3.5px, transparent 3.6px),
+    radial-gradient(rgba(191, 221, 242, 0.55) 2.5px, transparent 2.6px),
+    radial-gradient(rgba(248, 229, 165, 0.55) 2px, transparent 2.1px);
+  background-size: 64px 64px, 44px 44px, 52px 52px;
+  background-position: 0 0, 22px 28px, 40px 10px;
+}
+
+.dark .polkadot-soft {
+  background-image:
+    radial-gradient(rgba(231, 169, 192, 0.14) 3px, transparent 3.1px),
+    radial-gradient(rgba(167, 205, 232, 0.12) 2.5px, transparent 2.6px),
+    radial-gradient(rgba(235, 212, 139, 0.1) 2px, transparent 2.1px);
+  background-size: 64px 64px, 44px 44px, 52px 52px;
+  background-position: 0 0, 22px 28px, 40px 10px;
+}
+
+.polkadot-pink {
+  background-image:
+    radial-gradient(rgba(255, 252, 247, 0.72) 4px, transparent 4.2px),
+    radial-gradient(rgba(248, 229, 165, 0.55) 2.5px, transparent 2.7px);
+  background-size: 56px 56px, 56px 56px;
+  background-position: 0 0, 28px 28px;
+}
+
+.dark .polkadot-pink {
+  background-image:
+    radial-gradient(rgba(245, 198, 214, 0.12) 3.5px, transparent 3.7px),
+    radial-gradient(rgba(220, 209, 241, 0.1) 2.2px, transparent 2.4px);
+  background-size: 56px 56px, 56px 56px;
+  background-position: 0 0, 28px 28px;
+}
+
+.polkadot-blue {
+  background-image:
+    radial-gradient(rgba(255, 252, 247, 0.65) 4.5px, transparent 4.7px),
+    radial-gradient(rgba(198, 216, 187, 0.5) 2.5px, transparent 2.7px);
+  background-size: 72px 72px, 48px 48px;
+  background-position: 10px 8px, 34px 36px;
+}
+
+.dark .polkadot-blue {
+  background-image:
+    radial-gradient(rgba(191, 221, 242, 0.12) 3.8px, transparent 4px),
+    radial-gradient(rgba(198, 216, 187, 0.1) 2.2px, transparent 2.4px);
+  background-size: 72px 72px, 48px 48px;
+  background-position: 10px 8px, 34px 36px;
+}
+
+.polkadot-grid-dots {
+  background-image:
+    radial-gradient(rgba(220, 209, 241, 0.65) 3px, transparent 3.2px),
+    radial-gradient(rgba(245, 208, 181, 0.5) 2px, transparent 2.2px);
+  background-size: 46px 46px, 46px 46px;
+  background-position: 0 0, 23px 23px;
+}
+
+.dark .polkadot-grid-dots {
+  background-image:
+    radial-gradient(rgba(220, 209, 241, 0.12) 2.8px, transparent 3px),
+    radial-gradient(rgba(245, 208, 181, 0.08) 2px, transparent 2.2px);
+  background-size: 46px 46px, 46px 46px;
+  background-position: 0 0, 23px 23px;
+}
+
+.washi-tape {
+  position: relative;
+  opacity: 0.9;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.42),
+    rgba(255, 255, 255, 0.42) 6px,
+    transparent 6px,
+    transparent 12px
+  );
+  box-shadow: 0 2px 6px rgba(92, 66, 94, 0.12);
+}
+
+/* ============================================================
+   KEYFRAME ANIMATIONS — Bouncy, Gentle & Playful
+   ============================================================ */
+@keyframes floatSlow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50%      { transform: translateY(-14px) rotate(4deg); }
+}
+
+@keyframes floatReverse {
+  0%, 100% { transform: translateY(-8px) rotate(-3deg); }
+  50%      { transform: translateY(9px) rotate(3deg); }
+}
+
+@keyframes wiggleSoft {
+  0%, 100% { transform: rotate(-4deg) scale(1); }
+  50%      { transform: rotate(4deg) scale(1.06); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.72; transform: scale(0.92) rotate(0deg); }
+  50%      { opacity: 1; transform: scale(1.18) rotate(12deg); }
+}
+
+@keyframes revealUp {
+  0%   { opacity: 0; transform: translateY(28px) scale(0.97); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes maskReveal {
+  0%   { opacity: 0; clip-path: inset(6% 0 6% 0 round 28px); transform: scale(1.02); }
+  100% { opacity: 1; clip-path: none; transform: scale(1); }
+}
+
+@keyframes spinSlow {
+  0%   { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes pulseAura {
+  0%, 100% { opacity: 0.78; transform: scale(1); }
+  50%      { opacity: 1; transform: scale(1.035); }
+}
+
+@keyframes fadeIn {
+  0%   { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+@keyframes scaleIn {
+  0%   { opacity: 0; transform: scale(0.91) translateY(14px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes bobBlob {
+  0%, 100% { border-radius: 62% 38% 54% 46% / 44% 58% 42% 56%; }
+  50%      { border-radius: 44% 56% 42% 58% / 56% 42% 58% 44%; }
+}
+
+@keyframes marqueeSlide {
+  0%   { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* ============================================================
+   ANIMATION UTILITY CLASSES
+   ============================================================ */
+@layer utilities {
+  .animate-float-slow {
+    animation: floatSlow 6.8s ease-in-out infinite;
+  }
+
+  .animate-float-reverse {
+    animation: floatReverse 8.2s ease-in-out infinite;
+  }
+
+  .animate-wiggle-soft {
+    animation: wiggleSoft 4.2s ease-in-out infinite;
+  }
+
+  .animate-twinkle {
+    animation: twinkle 3.6s ease-in-out infinite;
+  }
+
+  .animate-reveal-up {
+    animation: revealUp 0.72s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+
+  .animate-mask-reveal {
+    animation: maskReveal 0.68s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+
+  .animate-spin-slow {
+    animation: spinSlow 22s linear infinite;
+  }
+
+  .animate-pulse-aura {
+    animation: pulseAura 5.2s ease-in-out infinite;
+  }
+
+  .animate-fade-in {
+    animation: fadeIn 0.25s ease-out forwards;
+  }
+
+  .animate-scale-in {
+    animation: scaleIn 0.34s cubic-bezier(0.34, 1.56, 0.64, 1) forwards;
+  }
+
+  .animate-blob-morph {
+    animation: bobBlob 11s ease-in-out infinite;
+  }
+
+  .animate-marquee-slide {
+    animation: marqueeSlide 26s linear infinite;
+  }
+}
+
+/* ============================================================
+   VERTICAL WRITING
+   ============================================================ */
+.vertical-writing {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* ============================================================
+   CUSTOM PLAYFUL SCROLLBAR
+   ============================================================ */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #FFF7EB;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: #241F33;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #F5C6D6, #BFDDF2, #DCD1F1);
+  border-radius: 9999px;
+  border: 2px solid #FFF7EB;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #9F7EA3, #6F8FB0, #8877AE);
+  border: 2px solid #241F33;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #E7A9C0 transparent;
+}
+
+/* ============================================================
+   GLOBAL BASE STYLES
+   ============================================================ */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Nunito', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ============================================================
+   REDUCED MOTION SUPPORT
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
